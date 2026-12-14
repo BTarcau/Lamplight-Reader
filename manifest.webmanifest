@@ -1,6 +1,6 @@
 {
-  "name": "Audiobooks",
-  "short_name": "Audiobooks",
+  "name": "Lamplight Reader",
+  "short_name": "Lamplight",
   "description": "Offline audiobook player. Each folder is a book; your place is saved automatically.",
   "start_url": "./",
   "scope": "./",

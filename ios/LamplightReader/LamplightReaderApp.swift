@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct ABPlayerApp: App {
+struct LamplightReaderApp: App {
     @State private var library: Library
     @State private var player: Player
     @State private var reader: ReaderPlayer

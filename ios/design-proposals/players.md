@@ -2,7 +2,7 @@
 
 *Design proposal, no code changed. Scope: the two playback screens, the mini player at the bottom of the library, switching between an audiobook and a book, and the lock screen. The library and settings have their own proposals (`library.md`, `settings-and-flows.md`).*
 
-Written from reading the code (paths below are relative to `ios/ABPlayer/`). I didn't run the app for this pass, so the wireframes are drawn from the view code, not from screenshots.
+Written from reading the code (paths below are relative to `ios/LamplightReader/`). I didn't run the app for this pass, so the wireframes are drawn from the view code, not from screenshots.
 
 ---
 

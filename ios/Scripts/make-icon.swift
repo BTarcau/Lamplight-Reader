@@ -1,12 +1,12 @@
 // Draws the Lamplight app icon (a lamp shining on an open book) as clean
 // vector shapes and writes a 1024×1024 PNG with no transparency.
 //
-//   swift ios/Scripts/make-icon.swift ios/ABPlayer/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+//   swift ios/Scripts/make-icon.swift ios/LamplightReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png
 //
 // With --mark it draws only the lamp, its light and the book on a transparent
 // background, cropped to the drawing (the library title's mark):
 //
-//   swift ios/Scripts/make-icon.swift --mark ios/ABPlayer/Assets.xcassets/LamplightMark.imageset/mark.png
+//   swift ios/Scripts/make-icon.swift --mark ios/LamplightReader/Assets.xcassets/LamplightMark.imageset/mark.png
 
 import CoreGraphics
 import Foundation

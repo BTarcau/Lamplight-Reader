@@ -1,6 +1,6 @@
 # Lamplight for iPhone
 
-A SwiftUI version of the AB-Player web app, built with AVFoundation. Same idea: each folder of audio files you add is one book, and it remembers where you stopped. Being a real app, it can do a lot that the Home Screen web app couldn't.
+A SwiftUI version of the Lamplight Reader web app, built with AVFoundation. Same idea: each folder of audio files you add is one book, and it remembers where you stopped. Being a real app, it can do a lot that the Home Screen web app couldn't.
 
 Requires iOS 18 or later. Third-party dependencies: [kokoro-coreml](https://github.com/mattmireles/kokoro-coreml) (Apache-2.0) for the Kokoro voice, which brings MisakiSwift and MLX (Apache-2.0 and MIT), and [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0, with ONNX Runtime, MIT) for the cloned narrator voices, which use Kyutai's [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0). Run `ios/Scripts/setup-kokoro.sh` and `ios/Scripts/setup-pocket.sh` once before building; the Pocket voices come from reference clips in `ios/PocketVoices/` (see `ios/Scripts/pocket-reference.py`), which stay out of git. Credits are in Settings › Acknowledgements.
 
@@ -70,27 +70,27 @@ ios/Scripts/setup-kokoro.sh
 
 Without it the app still builds and runs; it just uses the iPhone voice and says why Kokoro isn't available.
 
-Then open `ios/ABPlayer.xcodeproj` in Xcode (26 or later; the first build fetches the kokoro-coreml package), pick an iPhone or simulator, and press Run. The first time Kokoro loads on an iPhone, Core ML compiles its models for that phone, which takes about a minute; after that it loads in seconds. If Xcode fails compiling MLX's Metal shaders, run `xcodebuild -downloadComponent MetalToolchain` once.
+Then open `ios/LamplightReader.xcodeproj` in Xcode (26 or later; the first build fetches the kokoro-coreml package), pick an iPhone or simulator, and press Run. The first time Kokoro loads on an iPhone, Core ML compiles its models for that phone, which takes about a minute; after that it loads in seconds. If Xcode fails compiling MLX's Metal shaders, run `xcodebuild -downloadComponent MetalToolchain` once.
 
 The app icon is drawn by `ios/Scripts/make-icon.swift` (lamp, light and pages as vector shapes); run it to regenerate `icon-1024.png` after changing it.
 
 To install on your own iPhone:
 
-1. In Xcode, select the **ABPlayer** target → **Signing & Capabilities**, tick **Automatically manage signing** and choose your team (a free Apple ID works; the app then expires after 7 days and needs re-running from Xcode).
+1. In Xcode, select the **LamplightReader** target → **Signing & Capabilities**, tick **Automatically manage signing** and choose your team (a free Apple ID works; the app then expires after 7 days and needs re-running from Xcode).
 2. If Xcode complains the bundle identifier is taken, change `com.bentarcau.lamplight` to something of your own (the project is set up for team T5C5GL2LW4).
 3. Connect the iPhone, select it as the run destination, and press Run. On the phone, allow the developer in **Settings → General → VPN & Device Management** the first time, and turn on **Developer Mode** if asked.
 
 From the command line (simulator):
 
 ```bash
-xcodebuild -project ios/ABPlayer.xcodeproj -scheme ABPlayer -destination 'platform=iOS Simulator,name=iPhone 17 Pro' build
+xcodebuild -project ios/LamplightReader.xcodeproj -scheme LamplightReader -destination 'platform=iOS Simulator,name=iPhone 17 Pro' build
 ```
 
 ## Code
 
 | File | Purpose |
 | --- | --- |
-| `ABPlayerApp.swift` | App entry; wires the library and player together, imports on launch/foreground and from "Open in" |
+| `LamplightReaderApp.swift` | App entry; wires the library and player together, imports on launch/foreground and from "Open in" |
 | `Models.swift` | `Book`, `Track`, `Chapter`, `Bookmark`; book-wide time ↔ file/offset mapping; formatting |
 | `Library.swift` | Stores books (`Application Support/Library/library.json` + one folder per book), covers, imports, the Files-app folder |
 | `Importer.swift` | Groups files into books, copies them, reads lengths, chapters, tags and artwork with AVFoundation |

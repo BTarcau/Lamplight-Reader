@@ -18,7 +18,7 @@ set -euo pipefail
 IOS_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$IOS_DIR/KokoroRuntime"
 WORK="$IOS_DIR/build/kokoro-setup"
-# Keep in step with the kokoro-coreml revision in ABPlayer.xcodeproj.
+# Keep in step with the kokoro-coreml revision in LamplightReader.xcodeproj.
 SDK_COMMIT=b23caa862f0585c2c65187d0fc97e0f8311041dc
 # The Hugging Face revision of the models that SDK commit expects
 # (KokoroHostedModels.revision in that commit).
@@ -33,7 +33,7 @@ command -v node >/dev/null || { echo "node is needed: brew install node"; exit 1
 # kokoro-coreml turns text into phonemes with MisakiSwift (Apache-2.0). For words
 # missing from its dictionary it runs a small neural network with MLX, which
 # uses the GPU by default; with the screen locked iOS refuses that, and MLX then
-# aborts the app. The patch runs that network on the CPU. ABPlayer.xcodeproj
+# aborts the app. The patch runs that network on the CPU. LamplightReader.xcodeproj
 # uses this copy in place of the one kokoro-coreml asks for (same revision).
 MISAKI="$IOS_DIR/Packages/MisakiSwift"
 MISAKI_COMMIT=3a27756a780fc138e328a96e533fb440a3419d5b

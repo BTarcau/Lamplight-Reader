@@ -1,4 +1,4 @@
-# AB-Player — Audiobooks for iPhone
+# Lamplight Reader — Audiobooks for iPhone
 
 > There is now also a native iPhone app, Lamplight, in [`ios/`](ios/README.md) with chapters, bookmarks, linked iCloud folders, smart rewind, and EPUB/PDF read-aloud with Kokoro running on the iPhone.
 
@@ -25,7 +25,7 @@ The app needs to be served over HTTPS. GitHub Pages is the easiest option:
 
 1. On GitHub, open **Settings → Pages** for this repository.
 2. Under **Build and deployment**, set Source to **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
-3. After a minute the site is live at `https://<your-username>.github.io/AB-Player/`.
+3. After a minute the site is live at `https://<your-username>.github.io/Lamplight-Reader/`.
    (GitHub Pages on a private repository needs a paid GitHub plan. Otherwise make the repository public. Your audio files are never uploaded; they stay on your phone.)
 4. Open that address in **Safari** on the iPhone, tap **Share → Add to Home Screen**, then open the app from its new icon.
 

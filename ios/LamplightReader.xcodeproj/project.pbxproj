@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		AB0000000000000000000001 /* ABPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ABPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0000000000000000000001 /* LamplightReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LamplightReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB0000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AB0000000000000000000011 /* KokoroRuntime */ = {isa = PBXFileReference; lastKnownFileType = folder; path = KokoroRuntime; sourceTree = "<group>"; };
 		AB000000000000000000001C /* PhononRuntime */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PhononRuntime; sourceTree = "<group>"; };
@@ -21,7 +21,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		AB0000000000000000000002 /* ABPlayer */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ABPlayer; sourceTree = "<group>"; };
+		AB0000000000000000000002 /* LamplightReader */ = {isa = PBXFileSystemSynchronizedRootGroup; path = LamplightReader; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,7 +40,7 @@
 		AB0000000000000000000004 = {
 			isa = PBXGroup;
 			children = (
-				AB0000000000000000000002 /* ABPlayer */,
+				AB0000000000000000000002 /* LamplightReader */,
 				AB0000000000000000000010 /* Info.plist */,
 				AB0000000000000000000011 /* KokoroRuntime */,
 				AB000000000000000000001C /* PhononRuntime */,
@@ -51,7 +51,7 @@
 		AB0000000000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AB0000000000000000000001 /* ABPlayer.app */,
+				AB0000000000000000000001 /* LamplightReader.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -59,9 +59,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AB0000000000000000000006 /* ABPlayer */ = {
+		AB0000000000000000000006 /* LamplightReader */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AB0000000000000000000007 /* Build configuration list for PBXNativeTarget "ABPlayer" */;
+			buildConfigurationList = AB0000000000000000000007 /* Build configuration list for PBXNativeTarget "LamplightReader" */;
 			buildPhases = (
 				AB0000000000000000000008 /* Sources */,
 				AB0000000000000000000003 /* Frameworks */,
@@ -72,15 +72,15 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				AB0000000000000000000002 /* ABPlayer */,
+				AB0000000000000000000002 /* LamplightReader */,
 			);
-			name = ABPlayer;
+			name = LamplightReader;
 			packageProductDependencies = (
 				AB0000000000000000000014 /* KokoroTTS */,
 				AB000000000000000000001F /* ptts */,
 			);
-			productName = ABPlayer;
-			productReference = AB0000000000000000000001 /* ABPlayer.app */;
+			productName = LamplightReader;
+			productReference = AB0000000000000000000001 /* LamplightReader.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = AB000000000000000000000B /* Build configuration list for PBXProject "ABPlayer" */;
+			buildConfigurationList = AB000000000000000000000B /* Build configuration list for PBXProject "LamplightReader" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -117,7 +117,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AB0000000000000000000006 /* ABPlayer */,
+				AB0000000000000000000006 /* LamplightReader */,
 			);
 		};
 /* End PBXProject section */
@@ -256,7 +256,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AB0000000000000000000007 /* Build configuration list for PBXNativeTarget "ABPlayer" */ = {
+		AB0000000000000000000007 /* Build configuration list for PBXNativeTarget "LamplightReader" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB000000000000000000000E /* Debug */,
@@ -265,7 +265,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AB000000000000000000000B /* Build configuration list for PBXProject "ABPlayer" */ = {
+		AB000000000000000000000B /* Build configuration list for PBXProject "LamplightReader" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB000000000000000000000C /* Debug */,
